@@ -1,45 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title">
   <title id="title">Anderson Costa · Software developer</title>
   <defs>
-    <radialGradient id="background" cx="84%" cy="45%" r="72%">
-      <stop stop-color="#19283A"/>
-      <stop offset=".53" stop-color="#121B27"/>
+    <radialGradient id="background" cx="83%" cy="38%" r="73%">
+      <stop stop-color="#11243E"/>
+      <stop offset=".48" stop-color="#101A28"/>
       <stop offset="1" stop-color="#0D1117"/>
     </radialGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M0 0H24M0 0V24" fill="none" stroke="#303B49" stroke-width="1"/>
+      <path d="M0 0H24M0 0V24" fill="none" stroke="#334864" stroke-width="1"/>
     </pattern>
-    <linearGradient id="grid-fade" x2="1" y2="0">
-      <stop offset=".45" stop-color="white" stop-opacity="0"/>
-      <stop offset=".88" stop-color="white" stop-opacity=".38"/>
-    </linearGradient>
+    <radialGradient id="grid-fade" cx="79%" cy="47%" r="57%">
+      <stop offset=".12" stop-color="white" stop-opacity=".45"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
     <mask id="grid-mask">
-      <rect width="960" height="216" fill="url(#grid-fade)"/>
+      <rect width="960" height="240" fill="url(#grid-fade)"/>
     </mask>
+    <radialGradient id="terminal-halo">
+      <stop stop-color="#2769BF" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#2769BF" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
-  <rect width="960" height="216" rx="8" fill="url(#background)"/>
-  <rect x=".5" y=".5" width="959" height="215" rx="7.5" fill="none" stroke="#30363D"/>
-  <rect x="1" y="1" width="958" height="214" rx="7" fill="url(#grid)" mask="url(#grid-mask)"/>
+  <rect width="960" height="240" rx="8" fill="url(#background)"/>
+  <rect x="1" y="1" width="958" height="238" rx="7" fill="url(#grid)" mask="url(#grid-mask)"/>
+  <rect x=".5" y=".5" width="959" height="239" rx="7.5" fill="none" stroke="#30363D"/>
 
-  <g fill="none">
-    <circle cx="809" cy="108" r="77" stroke="#26384F"/>
-    <path d="M712 53a112 112 0 0 1 177-24m16 131a112 112 0 0 1-138 52" stroke="#27394F" stroke-width="2"/>
-    <path d="m776 82 27 26-27 26m42-2h28" stroke="#58A6FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(796 120)">
+    <circle r="102" fill="url(#terminal-halo)"/>
+    <circle r="96" fill="none" stroke="#2D4663" stroke-width="1.5" pathLength="360"
+            stroke-dasharray="90 90" transform="rotate(-109)"/>
+    <circle r="66" fill="#0D1117" fill-opacity=".32" stroke="#314D6D"/>
+    <path d="m-17-18 14 14-14 14m22 8h28" fill="none" stroke="#58A6FF" stroke-width="4.5"
+          stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <g fill="#273544">
-    <path d="M543 47h6v6h-6zm0 18h6v6h-6zm0 18h6v6h-6zm0 18h6v6h-6zm0 18h6v6h-6zm0 18h6v6h-6zm0 18h6v6h-6zm0 18h6v6h-6z"/>
-    <path d="M562 65h48v6h-48zm57 0h70v6h-70zm-44 36h101v6H575zm0 36h43v6h-43zm53 0h69v6h-69zm-53 36h82v6h-82z"/>
-    <path d="M878 156h48v6h-48zm25 18h32v6h-32zm-25 18h37v6h-37z"/>
+  <g transform="translate(542 70)">
+    <path d="M2 0V100" stroke="#34475F" stroke-width="4" stroke-dasharray="4 8"/>
+    <g fill="#34475F">
+      <rect x="14" y="12" width="37" height="4"/>
+      <rect x="60" y="12" width="63" height="4"/>
+      <rect x="22" y="36" width="78" height="4"/>
+      <rect x="14" y="72" width="40" height="4"/>
+      <rect x="62" y="72" width="48" height="4"/>
+      <rect x="24" y="96" width="52" height="4"/>
+    </g>
+    <g fill="#1F6FEB">
+      <rect x="14" width="76" height="4"/>
+      <rect x="22" y="24" width="52" height="4"/>
+      <rect x="22" y="60" width="67" height="4"/>
+      <rect x="24" y="84" width="26" height="4"/>
+    </g>
   </g>
-  <g fill="#1F6FEB">
-    <path d="M562 47h87v6h-87zm13 36h62v6h-62zm0 36h97v6h-97zm0 36h38v6h-38zm60 0h40v6h-40z"/>
-    <path d="M878 174h18v6h-18z"/>
+
+  <g transform="translate(864 170)">
+    <path d="M0 2h46m-19 12h35m-51 12h27" fill="none" stroke="#34475F" stroke-width="4"/>
+    <rect y="12" width="18" height="4" fill="#1F6FEB"/>
   </g>
 
   <g font-family="Segoe UI, system-ui, sans-serif">
-    <text x="48" y="101" fill="#E6EDF3" font-size="62" font-weight="650" letter-spacing="-1.6">Anderson Costa</text>
-    <text x="51" y="153" fill="#58A6FF" font-size="34" font-weight="500">Software developer</text>
+    <text x="48" y="110" fill="#E6EDF3" font-size="62" font-weight="650" letter-spacing="-1.6">Anderson Costa</text>
+    <text x="51" y="162" fill="#58A6FF" font-size="34" font-weight="550">Software developer</text>
   </g>
 </svg>
